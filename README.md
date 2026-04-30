@@ -1,10 +1,10 @@
-# Lista de Contatos
+# Contact List
 
-Aplicação web simples para cadastro e gerenciamento de contatos, desenvolvida como parte das atividades práticas do curso de Java e Spring Boot da AlgaWorks.
+A simple contact management web application built with Java and Spring Boot during the AlgaWorks course.
 
-O projeto implementa um CRUD básico usando Spring MVC e Thymeleaf, com as telas renderizadas no servidor.
+The goal of this project was to practice the basics of a server-side web application using Spring MVC and Thymeleaf.
 
-## Tecnologias usadas
+## Technologies
 
 - Java 21
 - Spring Boot
@@ -14,52 +14,52 @@ O projeto implementa um CRUD básico usando Spring MVC e Thymeleaf, com as telas
 - HTML
 - CSS
 
-## Funcionalidades
+## Features
 
-- Listar contatos
-- Cadastrar novo contato
-- Editar contato existente
-- Atualizar informações de contato
-- Remover contato
+- List contacts
+- Add a new contact
+- Edit an existing contact
+- Update contact information
+- Delete a contact
 
-## Como os dados são armazenados
+## Data storage
 
-Os contatos são armazenados em memória, usando uma `ArrayList`.
+This project stores contacts in memory using an `ArrayList`.
 
-Isso significa que o projeto ainda não usa banco de dados. Ao reiniciar a aplicação, os dados cadastrados durante a execução são perdidos.
+There is no database in this version. Any contact added while the application is running will be lost when the application restarts.
 
-## Rotas principais
+## Main routes
 
-| Método | Rota | Descrição |
+| Method | Route | Description |
 |---|---|---|
-| GET | `/` | Página inicial |
-| GET | `/contatos` | Lista os contatos |
-| GET | `/contatos/novo` | Abre o formulário de cadastro |
-| POST | `/contatos` | Cadastra um novo contato |
-| GET | `/contatos/{id}/editar` | Abre o formulário de edição |
-| PUT | `/contatos/{id}` | Atualiza um contato |
-| DELETE | `/contatos/{id}` | Remove um contato |
+| GET | `/` | Home page |
+| GET | `/contatos` | Lists contacts |
+| GET | `/contatos/novo` | Opens the contact form |
+| POST | `/contatos` | Creates a new contact |
+| GET | `/contatos/{id}/editar` | Opens the edit form |
+| PUT | `/contatos/{id}` | Updates a contact |
+| DELETE | `/contatos/{id}` | Deletes a contact |
 
-## Como executar o projeto
+## Running locally
 
-No terminal, dentro da pasta do projeto, execute:
+Inside the project folder, run:
 
 ```bash
 ./mvnw spring-boot:run
 ```
 
-No Windows, também é possível usar:
+On Windows:
 
 ```bash
 mvnw.cmd spring-boot:run
 ```
 
-Depois acesse no navegador:
+Then open:
 
 ```text
 http://localhost:8080
 ```
 
-## Observação
+## Notes
 
-Este projeto foi desenvolvido como parte das atividades práticas do curso da AlgaWorks, com foco em aprendizado e prática dos fundamentos de uma aplicação web com Java, Spring Boot, Spring MVC e Thymeleaf.
+This is a study project from the AlgaWorks course. It helped me practice Java, Spring Boot, Spring MVC, Thymeleaf and the basic flow of a CRUD web application.
